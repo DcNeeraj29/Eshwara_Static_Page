@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eshwara Proptech | Own a Part of Prime Real Estate</title>
+<meta name="description" content="Eshwara Proptech Pvt. Ltd. Fractional commercial real estate, verified, documented and sized to your budget.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/motion.css">
+<link rel="stylesheet" href="css/styles.css">
+<!-- Three.js is loaded from a pinned CDN version. For offline use, see docs/README.md -->
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="Eshwara home">
+    <img class="brand-emblem" src="assets/logo-emblem.png" alt="" width="40" height="39">
+    <span class="brand-word"><b>ESHWARA</b><small>Proptech Pvt. Ltd.</small></span>
+  </a>
+  <nav class="navlinks" id="navlinks" aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#lifecycle">Journey</a>
+    <a href="#compare">Why Eshwara</a>
+    <a href="#how">How It Works</a>
+    <a href="#verify">Due Diligence</a>
+    <a href="#earn">Earn &amp; Exit</a>
+    <a href="#risks">Risks</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="topbar-actions">
+    <button class="sound" id="soundToggle" aria-pressed="false" aria-label="Play background music" title="Play background music">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>
+    </button>
+    <a class="btn primary top-cta" href="#contact">Talk to us</a>
+    <button class="navtoggle" id="navtoggle" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
+  </div>
+</header>
+
+<!-- 01 HERO (dark, 3D) -->
+<section class="slide hero" id="top">
+  <div class="hero-photo" role="img" aria-label="Night skyline of a city financial district">
+  <span class="light-sweep" aria-hidden="true"></span>
+  <i class="city-light" style="--x:48%;--y:62%;--d:2.8s;--t:0s"></i>
+  <i class="city-light" style="--x:55%;--y:70%;--d:3.4s;--t:1.1s"></i>
+  <i class="city-light" style="--x:63%;--y:58%;--d:2.4s;--t:0.4s"></i>
+  <i class="city-light" style="--x:71%;--y:66%;--d:3.9s;--t:1.8s"></i>
+  <i class="city-light" style="--x:78%;--y:60%;--d:2.9s;--t:0.9s"></i>
+  <i class="city-light" style="--x:84%;--y:74%;--d:3.1s;--t:2.2s"></i>
+  <i class="city-light" style="--x:92%;--y:64%;--d:2.6s;--t:0.6s"></i>
+  <i class="city-light" style="--x:52%;--y:80%;--d:3.6s;--t:1.5s"></i>
+  <i class="city-light" style="--x:68%;--y:78%;--d:2.7s;--t:2.6s"></i>
+  <i class="city-light" style="--x:88%;--y:52%;--d:3.2s;--t:1.2s"></i>
+  <i class="city-light" style="--x:60%;--y:50%;--d:2.5s;--t:0.2s"></i>
+  <i class="city-light" style="--x:75%;--y:84%;--d:3.3s;--t:2.0s"></i>
+</div>
+  <div class="orb a" aria-hidden="true" data-speed="-0.15"></div>
+  <div class="orb b" aria-hidden="true" data-speed="0.12"></div>
+  <div class="hero-fade" aria-hidden="true"></div>
+  <div class="wrap hero-content">
+    <div class="reveal"><span class="eyebrow"><span class="live" style="color:inherit">Central India · Fractional commercial real estate</span></span></div>
+    <h1 class="wr">Own a part of prime real estate.</h1>
+    <p class="hero-lead reveal">Eshwara Proptech Private Limited</p>
+    <p class="reveal">Democratizing real estate ownership through technology. Premium commercial and plotted assets, from ₹2,000 per sq. ft., each one verified, documented, and sized to fit your budget.</p>
+    <div class="stats reveal">
+      <div class="stat"><b data-count="2000" data-prefix="₹">₹2,000</b><span>starting rate per sq. ft.</span></div>
+      <div class="stat"><b data-count="6">6</b><span>stages, end to end</span></div>
+      <div class="stat"><b data-count="12" data-suffix=" mo">12 mo</b><span>minimum holding before a structured exit request</span></div>
+    </div>
+    <div class="reveal">
+      <a class="btn primary" href="#lifecycle">Follow the journey &rarr;</a>
+      <a class="btn ghost" href="#risks">Read the risk disclosure</a>
+    </div>
+  </div>
+  <div class="scroll-hint">Scroll</div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Verified title</span><span>Paperless onboarding</span><span>Documented ownership</span><span>Digital records</span><span>Structured exits</span>
+    <span>Verified title</span><span>Paperless onboarding</span><span>Documented ownership</span><span>Digital records</span><span>Structured exits</span>
+  </div>
+</div>
+
+<!-- 02 ABOUT (light) -->
+<section class="slide theme-light" id="about">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow reveal">01 · Who we are</span>
+      <h2 class="wr">Real estate, opened up to more people.</h2>
+      <p class="lede reveal">Eshwara transforms how property is owned. Through technology, legal diligence, and open information, we make it possible to hold a verified share of a high-value asset, without needing to buy the whole thing.</p>
+    </div>
+    <div class="stack">
+      <div class="glass tilt reveal">
+        <span class="num">OUR MISSION</span>
+        <h3>Ownership that fits your budget</h3>
+        <p>Prime commercial property has long been out of reach for most buyers. We make a share of it available, with the same care a whole purchase would receive.</p>
+      </div>
+      <div class="glass tilt reveal">
+        <span class="num">BREAKING THE CAPITAL BARRIER</span>
+        <h3>You don't need crores to begin</h3>
+        <p>Choose the size of your fraction, review the documents, and buy a legally secure share based on your own budget.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 PRINCIPLES (dark) -->
+<section class="slide theme-dark" id="pillars">
+  <div class="wrap">
+    <span class="eyebrow reveal">02 · Our principles</span>
+    <h2 class="wr">Four commitments behind every fraction.</h2>
+    <div class="grid g4 mt">
+      <div class="glass tilt reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 6h6zM17 7l-3 6h6z"/></svg></div>
+        <span class="num">01</span><h3>Legal first</h3><p>Strict title verification and asset-backed co-ownership, before anything else.</p>
+      </div>
+      <div class="glass tilt reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+        <span class="num">02</span><h3>Built digital</h3><p>Paperless onboarding and a portfolio you can follow in real time.</p>
+      </div>
+      <div class="glass tilt reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <span class="num">03</span><h3>Clear by design</h3><p>Full visibility into operations, and governance rules that apply fairly to everyone.</p>
+      </div>
+      <div class="glass tilt reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg></div>
+        <span class="num">04</span><h3>Liquidity, structured</h3><p>Defined exit mechanisms, so the path back to your capital is planned in advance.</p>
+      </div>
+    </div>
+    <p class="callout reveal"><strong>End to end.</strong> The SPV owns the property and pays distributions from rental income, in the order set by the cash flow waterfall. Eshwara provides the platform and process support, so you can stay a passive co-owner.</p>
+  </div>
+</section>
+
+<!-- 04 LIFECYCLE (light, 3D ring) -->
+<section class="slide theme-light" id="lifecycle">
+  <div class="wrap">
+    <span class="eyebrow reveal">03 · The journey</span>
+    <h2 class="wr">Six stages. One continuous path.</h2>
+    <p class="lede reveal">Select a stage on the ring to see what happens at that point. Use ← and → to move around.</p>
+    <div class="split mt lifecycle">
+      <div class="ring reveal" id="ring">
+        <div class="canvas-layer" id="ring-canvas" aria-hidden="true"></div>
+        <div class="ring-center">ESHWARA</div>
+      </div>
+      <div class="glass tilt stage-detail reveal" id="stageDetail" aria-live="polite">
+        <span class="eyebrow" id="stageNum">01 / 06</span>
+        <h3 id="stageTitle">Discover</h3>
+        <p id="stageText"></p>
+        <div class="step-dots" id="stageDots"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 QUOTE (dark) -->
+<section class="slide quote-slide">
+  <div class="orb a" aria-hidden="true" data-speed="-0.2"></div>
+  <div class="wrap reveal">
+    <p class="quote">"You don't have to own the whole property to own a <em>part</em> of its potential."</p>
+    <p class="quote-src">The asset can be massive. Your beginning doesn't have to be.</p>
+  </div>
+</section>
+
+<!-- 06 COMPARE (light) -->
+<section class="slide theme-light" id="compare">
+  <div class="wrap">
+    <span class="eyebrow reveal">04 · The difference</span>
+    <h2 class="wr">The old way, and the Eshwara way.</h2>
+    <div class="compare mt">
+      <div class="glass col reveal">
+        <span class="col-head old">Buying the whole property</span>
+        <div class="flow-row">Find it → Investigate → Raise the full amount → Manage it → Find a buyer</div>
+        <div class="item"><span class="ic bad">&times;</span><div><strong>Full upfront capital</strong><span>You need the entire amount before you can start.</span></div></div>
+        <div class="item"><span class="ic bad">&times;</span><div><strong>Diligence on your own</strong><span>Legal and title checks are often arranged separately.</span></div></div>
+        <div class="item"><span class="ic bad">&times;</span><div><strong>Paperwork at every turn</strong><span>Multiple documents, registrations and transactions.</span></div></div>
+        <div class="item"><span class="ic bad">&times;</span><div><strong>Running it yourself</strong><span>Tenants, upkeep and operations can fall on the owner.</span></div></div>
+        <div class="item"><span class="ic bad">&times;</span><div><strong>A narrow exit</strong><span>Selling means finding a buyer for the entire property.</span></div></div>
+      </div>
+      <div class="glass col new tilt reveal">
+        <span class="col-head">The Eshwara model</span>
+        <div class="flow-row">Select → Verify → Acquire a fraction → Earn → Exit</div>
+        <div class="item"><span class="ic ok">&#10003;</span><div><strong>Start with your budget</strong><span>Begin with a verified share sized to what you can invest.</span></div></div>
+        <div class="item"><span class="ic ok">&#10003;</span><div><strong>Legal checks up front</strong><span>Every property goes through institutional-grade review before you commit.</span></div></div>
+        <div class="item"><span class="ic ok">&#10003;</span><div><strong>Digital from start to finish</strong><span>Online KYC, digital agreements and SPV-based ownership.</span></div></div>
+        <div class="item"><span class="ic ok">&#10003;</span><div><strong>Passive co-ownership</strong><span>The SPV owns the asset. Property costs are paid from SPV funds, and distributions follow the cash flow waterfall.</span></div></div>
+        <div class="item"><span class="ic ok">&#10003;</span><div><strong>Planned exit windows</strong><span>Defined options to sell or transfer your fraction.</span></div></div>
+      </div>
+    </div>
+    <p class="shift reveal">Own a fraction. Access the asset. Participate in its value.</p>
+  </div>
+</section>
+
+<!-- 07 HOW IT WORKS (dark) -->
+<section class="slide theme-dark" id="how">
+  <div class="wrap">
+    <span class="eyebrow reveal">05 · How it works</span>
+    <h2 class="wr">Three moves, from first look to final exit.</h2>
+    <div class="tabs reveal" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-tab="how" data-idx="0">01 Discover &amp; select</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="how" data-idx="1">02 Verify &amp; acquire</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="how" data-idx="2">03 Earn &amp; exit</button>
+    </div>
+    <div class="steps">
+      <div class="glass tilt step panel on" data-group="how" data-idx="0">
+        <span class="badge">MOVE 01</span>
+        <h3>Find the right asset</h3>
+        <p>Browse residential, commercial, farmhouse and holiday-home opportunities. Compare pricing, rental potential and verified documentation in one place.</p>
+        <div class="ops"><span>Browse</span><span>Review documents</span><span>Choose your fraction</span></div>
+      </div>
+      <div class="glass tilt step panel" data-group="how" data-idx="1">
+        <span class="badge">MOVE 02</span>
+        <h3>Verify, fund, own</h3>
+        <p>Complete digital KYC, read the agreements, fund your allocation, and receive documentation of your fractional interest under the applicable ownership structure.</p>
+        <div class="ops"><span>Digital KYC</span><span>Document review</span><span>Fund &amp; acquire</span></div>
+      </div>
+      <div class="glass tilt step panel" data-group="how" data-idx="2">
+        <span class="badge">MOVE 03</span>
+        <h3>Track, participate, exit</h3>
+        <p>Follow your holding on your dashboard, receive applicable rental distributions, and use structured transfer or exit routes that follow each property's terms.</p>
+        <div class="ops"><span>Hold &amp; track</span><span>Earn distributions</span><span>Transfer or exit</span></div>
+      </div>
+    </div>
+    <p class="callout reveal">Curated assets, transparent diligence and structured ownership, made accessible.</p>
+  </div>
+</section>
+
+<!-- 08 DISCOVER (light) -->
+<section class="slide theme-light" id="discover">
+  <div class="wrap">
+    <span class="eyebrow reveal">06 · Discover</span>
+    <h2 class="wr">Browse. Filter. Review. Choose.</h2>
+    <div class="grid g4 mt">
+      <div class="glass tilt reveal"><span class="num">01 · BROWSE</span><h3>One catalogue</h3><p>Verified inventory across curated categories, in a single place.</p><div class="chips"><span class="chip">Commercial</span><span class="chip">Residential</span><span class="chip">Farmhouses &amp; holiday homes</span></div></div>
+      <div class="glass tilt reveal"><span class="num">02 · FILTER</span><h3>Find your match</h3><p>Narrow by location and by the investment profile you're comfortable with.</p><div class="chips"><span class="chip">City &amp; micro-market</span><span class="chip">Rental potential</span><span class="chip">Ticket size</span></div></div>
+      <div class="glass tilt reveal"><span class="num">03 · REVIEW</span><h3>Read before you commit</h3><p>Legal, financial, valuation and property records are open to you before any capital moves.</p><div class="chips"><span class="chip">Title documents</span><span class="chip">Photos &amp; location</span><span class="chip">Valuation</span></div></div>
+      <div class="glass tilt reveal"><span class="num">04 · SELECT</span><h3>Pick your share</h3><p>Choose your fraction, confirm the allocation, and move on to onboarding.</p><div class="chips"><span class="chip">Sq. ft. per unit</span><span class="chip">Confirm allocation</span><span class="chip">Continue to KYC →</span></div></div>
+    </div>
+    <p class="callout reveal">Clear information and due diligence, before you commit capital.</p>
+  </div>
+</section>
+
+<!-- 09 DUE DILIGENCE (dark) -->
+<section class="slide theme-dark" id="verify">
+  <div class="wrap">
+    <span class="eyebrow reveal">07 · Due diligence</span>
+    <h2 class="wr">Look beneath the surface before you own a piece of it.</h2>
+    <p class="lede reveal">Property, finances and law. Each property comes with the information behind the opportunity.</p>
+    <div class="tabs reveal" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-tab="verify" data-idx="0">01 The property</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="verify" data-idx="1">02 The numbers</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="verify" data-idx="2">03 The law</button>
+    </div>
+    <div class="panel on" data-group="verify" data-idx="0"><div class="panel-grid">
+      <div class="glass tilt"><h3>Location</h3><ul><li>Micro-market, connectivity and nearby development</li></ul></div>
+      <div class="glass tilt"><h3>Specifications</h3><ul><li>Total area, layout and property details</li><li>Commercial, residential, farmhouse or holiday home</li></ul></div>
+      <div class="glass tilt"><h3>Media</h3><ul><li>Photographs and site information</li><li>Site walkthroughs, where available</li></ul></div>
+      <div class="glass tilt"><h3>The asset first</h3><ul><li>Value, then title, then informed ownership</li></ul></div>
+    </div></div>
+    <div class="panel" data-group="verify" data-idx="1"><div class="panel-grid">
+      <div class="glass tilt"><h3>Valuation</h3><ul><li>Valuation and independent assessment reports, where available</li></ul></div>
+      <div class="glass tilt"><h3>Pricing</h3><ul><li>Price per sq. ft. and applicable acquisition costs</li></ul></div>
+      <div class="glass tilt"><h3>Rental information</h3><ul><li>Existing or expected rent, where applicable</li></ul></div>
+      <div class="glass tilt"><h3>Operating costs</h3><ul><li>Maintenance and property-related expenses</li></ul></div>
+    </div></div>
+    <div class="panel" data-group="verify" data-idx="2"><div class="panel-grid">
+      <div class="glass tilt"><h3>Title</h3><ul><li>Title records and legal ownership documents</li></ul></div>
+      <div class="glass tilt"><h3>Revenue records</h3><ul><li>Land, municipal and revenue records, where applicable</li></ul></div>
+      <div class="glass tilt"><h3>Approvals</h3><ul><li>Statutory and development approvals, where applicable</li></ul></div>
+      <div class="glass tilt"><h3>Structure</h3><ul><li>SPV / LLP documentation for the asset</li></ul></div>
+    </div></div>
+    <p class="callout reveal">Understand the asset behind the opportunity before you acquire a fraction.</p>
+  </div>
+</section>
+
+<!-- 10 YOUR FRACTION (light, calculator + 3D tile field) -->
+<section class="slide theme-light" id="fraction">
+  <div class="wrap">
+    <span class="eyebrow reveal">08 · Your fraction</span>
+    <h2 class="wr">Budget in, square feet out.</h2>
+    <p class="lede reveal">Move the slider and watch your share take shape. The figures are illustrative, and each listing states its own rate and minimum ticket.</p>
+    <div class="split mt">
+      <div class="glass tilt reveal">
+        <span class="tag-illus">Illustrative</span>
+        <div class="field">
+          <label for="budget">Your budget (₹)</label>
+          <input type="number" id="budget" min="1000" step="1000" value="50000">
+          <input type="range" id="budgetRange" min="5000" max="500000" step="5000" value="50000" aria-label="Budget slider">
+          <div class="presets" id="presets">
+            <button data-v="10000">₹10,000</button>
+            <button data-v="50000">₹50,000</button>
+            <button data-v="100000">₹1,00,000</button>
+            <button data-v="500000">₹5,00,000</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="rate">Property rate (₹ per sq. ft.)</label>
+          <input type="number" id="rate" min="1" step="50" value="2000">
+        </div>
+        <div class="result">
+          <div class="val" id="sqft">25 sq. ft.</div>
+          <div class="lbl">Illustrative fraction</div>
+        </div>
+        <p class="formula" id="formulaLine">₹50,000 ÷ ₹2,000 = 25 sq. ft.</p>
+      </div>
+      <div class="glass tilt reveal">
+        <div class="canvas-layer small" id="fraction-canvas" aria-hidden="true"></div>
+        <p class="small" id="fractionCaption" style="margin-top:10px"></p>
+        <h3 style="margin-top:22px">Sample allocations</h3>
+        <table class="alloc">
+          <tr><td>₹10,000</td><td>5 sq. ft.</td></tr>
+          <tr class="ex"><td>₹50,000 <span class="chip">Example</span></td><td>25 sq. ft.</td></tr>
+          <tr><td>₹1,00,000</td><td>50 sq. ft.</td></tr>
+          <tr><td>₹5,00,000</td><td>250 sq. ft.</td></tr>
+        </table>
+        <p class="small">Minimum ticket size and per-square-foot pricing are disclosed for each listing. The rates and examples here are illustrative.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 ONBOARDING (dark) -->
+<section class="slide theme-dark" id="onboard">
+  <div class="wrap">
+    <span class="eyebrow reveal">09 · Getting started</span>
+    <h2 class="wr">Reserve it, verify it, begin it.</h2>
+    <div class="grid g4 mt">
+      <div class="glass tilt reveal"><span class="num">01 · PROPERTY</span><h3>Pick the property</h3><p>Choose a vetted opportunity from active inventory.</p></div>
+      <div class="glass tilt reveal"><span class="num">02 · ALLOCATION</span><h3>Set your share</h3><p>Choose square feet based on your capital and what's available.</p></div>
+      <div class="glass tilt reveal"><span class="num">03 · FINANCIALS</span><h3>See the total</h3><p>Review the unit rate, the total amount and the relevant transaction costs.</p></div>
+      <div class="glass tilt reveal"><span class="num">04 · GOVERNANCE</span><h3>Read the terms</h3><p>Review the ownership structure, SPV / LLP documents and property-specific disclosures.</p></div>
+    </div>
+    <div class="flowline reveal"><strong>Reserve &amp; onboard</strong><span>Reserve your fraction</span><i>→</i><span>Sign in securely</span><i>→</i><span>Complete digital KYC</span></div>
+    <h3 class="reveal sub-h">Your onboarding, step by step</h3>
+    <div class="grid g4">
+      <div class="glass tilt reveal"><span class="num">01 · ACCOUNT</span><h3>Create your account</h3><p>Verify your mobile number with a one-time OTP.</p></div>
+      <div class="glass tilt reveal"><span class="num">02 · PROFILE</span><h3>Choose your profile</h3><p>Select the investor or entity type that fits you.</p></div>
+      <div class="glass tilt reveal"><span class="num">03 · KYC</span><h3>Verify your identity</h3><p>Complete the applicable KYC with your identity and supporting documents.</p></div>
+      <div class="glass tilt reveal"><span class="num">04 · BANK</span><h3>Link your bank</h3><p>Verify the account used for settlement and future payouts.</p></div>
+    </div>
+    <p class="callout reveal">A verified profile is the foundation of every secure digital acquisition.</p>
+  </div>
+</section>
+
+<!-- 12 KYC (light) -->
+<section class="slide theme-light" id="kyc">
+  <div class="wrap">
+    <span class="eyebrow reveal">10 · Identity</span>
+    <h2 class="wr">Verified with care, once.</h2>
+    <div class="grid g4 mt">
+      <div class="glass tilt reveal"><h3>Statutory identity</h3><ul><li>PAN verification</li><li>Government ID and address document</li><li>Identity verification</li><li>Tax and government records</li></ul></div>
+      <div class="glass tilt reveal"><h3>Your particulars</h3><ul><li>Individual or signatory name</li><li>Registered communication address</li><li>Date of birth or incorporation details</li><li>Investor and entity classification</li></ul></div>
+      <div class="glass tilt reveal"><h3>Banking</h3><ul><li>Primary bank account and IFSC</li><li>Penny-drop verification</li><li>Payout account linkage</li></ul></div>
+      <div class="glass tilt reveal"><h3>Governance &amp; documents</h3><ul><li>Applicable KYC or entity documents</li><li>Signatory documents, where applicable</li><li>Supporting records, where required</li></ul></div>
+    </div>
+    <div class="flowline reveal"><strong>Verification</strong><span>KYC submitted</span><i>→</i><span>Checked</span><i>→</i><span>KYC approved</span></div>
+  </div>
+</section>
+
+<!-- 13 PAYMENT (dark) -->
+<section class="slide theme-dark" id="payment">
+  <div class="wrap">
+    <span class="eyebrow reveal">11 · Payment</span>
+    <h2 class="wr">A payment trail you can follow.</h2>
+    <div class="grid g4 mt">
+      <div class="glass tilt reveal"><span class="num">01 · INSTRUCTION</span><h3>See the summary</h3><p>Review your property, allocation, unit rate and statutory charges before paying.</p></div>
+      <div class="glass tilt reveal"><span class="num">02 · SETTLEMENT</span><h3>Pay securely</h3><p>Use the secure gateway or the supported bank transfer channel, as instructed.</p></div>
+      <div class="glass tilt reveal"><span class="num">03 · VERIFICATION</span><h3>Reconcile</h3><p>Share the transaction reference where required, so we can match and verify it.</p></div>
+      <div class="glass tilt reveal"><span class="num">04 · PORTFOLIO</span><h3>Reflected instantly</h3><p>Once verified, the transaction shows in your portfolio and ledger.</p></div>
+    </div>
+    <p class="callout reveal">Every payment connects to a documented acquisition.</p>
+  </div>
+</section>
+
+<!-- 14 OWNERSHIP (light) -->
+<section class="slide theme-light" id="ownership">
+  <div class="wrap">
+    <span class="eyebrow reveal">12 · Ownership</span>
+    <h2 class="wr">Your asset. Your portfolio. Your deed.</h2>
+    <p class="lede reveal">Your property records, LLP co-ownership deed, acquisition details and portfolio sit together in your Eshwara account.</p>
+    <div class="grid g4 mt">
+      <div class="glass tilt reveal"><span class="num">01 · THE ASSET</span><h3>Property record</h3><p>Location, asset type, unique Asset ID and SPV / LLP particulars.</p></div>
+      <div class="glass tilt reveal"><span class="num">02 · YOUR SHARE</span><h3>Allocation &amp; capital</h3><p>Your square feet, acquisition value, purchase date and fractional interest.</p></div>
+      <div class="glass tilt reveal"><span class="num">03 · THE DEED</span><h3>LLP deed &amp; documents</h3><p>Your LLP deed works as your co-ownership record, alongside agreements, receipts and history.</p></div>
+      <div class="glass tilt reveal"><span class="num">04 · THE PORTFOLIO</span><h3>Valuations &amp; exit options</h3><p>Indicative valuations, distribution records and the transfer or exit routes available to you.</p></div>
+    </div>
+    <p class="callout reveal">An LLP deed or platform record does not, on its own, establish registered title to the underlying property. Document form, execution, stamping and registration depend on the applicable legal structure and prevailing law.</p>
+  </div>
+</section>
+
+<!-- 15 FUNDING (dark) -->
+<section class="slide theme-dark" id="funding">
+  <div class="wrap">
+    <span class="eyebrow reveal">13 · How capital comes together</span>
+    <h2 class="wr">From pooled capital to documented ownership.</h2>
+    <p class="lede reveal">Subscriptions connect to the acquisition, the SPV / LLP holds the asset, and your rights are written down.</p>
+    <div class="grid g4 mt">
+      <div class="glass tilt reveal"><span class="num">01 · GATHER</span><h3>Open the window</h3><p>The property is listed with its terms and funding target. Investors subscribe during the window.</p><span class="chip">Illustrative window: up to 45 days, subject to campaign terms</span></div>
+      <div class="glass tilt reveal"><span class="num">02 · SETTLE</span><h3>Close the deal</h3><p>Once the target is met, payments are reconciled and legal and registration steps are completed.</p></div>
+      <div class="glass tilt reveal"><span class="num">03 · HOLD</span><h3>Hold through the SPV / LLP</h3><p>The property is held through the applicable SPV / LLP, with governance set in the transaction documents.</p></div>
+      <div class="glass tilt reveal"><span class="num">04 · RECORD</span><h3>Your rights, on paper</h3><p>Your admission and interest are documented, and the executed LLP deed sits in your portfolio.</p></div>
+    </div>
+    <div class="flowline reveal"><span>Target reached</span><i>→</i><span>Property acquired</span><i>→</i><span>Rights documented</span></div>
+    <p class="fine reveal">Funding timelines, acquisition, registration, SPV / LLP governance and investor rights are subject to definitive transaction agreements, applicable legal documentation and prevailing law.</p>
+  </div>
+</section>
+
+<!-- 16 EARN & EXIT (light) -->
+<section class="slide theme-light" id="earn">
+  <div class="wrap">
+    <span class="eyebrow reveal">14 · Earn &amp; exit</span>
+    <h2 class="wr">Earn while you hold. Exit on defined terms.</h2>
+    <p class="lede reveal">Receive your share of rental income during ownership, and explore structured routes to transfer, rebalance or liquidate your holding.</p>
+    <div class="tabs reveal" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-tab="earn" data-idx="0">Rental distributions</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="earn" data-idx="1">Peer-to-peer transfer</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="earn" data-idx="2">Full-asset buyout</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="earn" data-idx="3">12-month exit window</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="earn" data-idx="4">Collective decision</button>
+    </div>
+    <div class="panel on" data-group="earn" data-idx="0"><div class="glass tilt detail">
+      <span class="num">EARN · WHILE YOU HOLD</span><h3>Rental distributions</h3>
+      <p>Receive your share of net rental income from the SPV, in proportion to your Profit-Sharing Ratio. Distributions come only after statutory dues, operating costs and approved reserves, and depend on occupancy and rent collection. No distribution is assured.</p>
+      <div class="flow">Rent collected → Expenses &amp; deductions → Your pro-rata distribution</div>
+    </div></div>
+    <div class="panel" data-group="earn" data-idx="1"><div class="glass tilt detail">
+      <span class="num">EXIT 01 · SECONDARY MARKETPLACE</span><h3>Peer-to-peer transfer</h3>
+      <p>List any number of your Titles (one square foot each) on the P2P Desk. The listing price per Title may not be more than 12% above the price you paid for it. A transfer takes effect only after the SPV consents and admits the buyer. Eshwara does not guarantee a buyer, price or completion.</p>
+      <div class="flow">Seller representation → Buyer matched → Settlement outside the Designated Account → SPV consent &amp; admission → Records updated</div>
+      <p class="small"><strong>Illustrative only:</strong> 100 sq. ft. × ₹2,000 per sq. ft. = ₹2,00,000 purchase price. The 12% ceiling allows a listing price of up to ₹2,24,000. It is a ceiling, not an expected price or a return. P2P Desk fees are 1.25% for the buyer and 1.25% for the seller, plus 18% GST.</p>
+    </div></div>
+    <div class="panel" data-group="earn" data-idx="2"><div class="glass tilt detail">
+      <span class="num">EXIT 02 · FULL-ASSET BUYOUT</span><h3>Full-asset buyout</h3>
+      <p>An eligible buyer can acquire the remaining fractions and consolidate ownership, subject to seller participation and transaction terms.</p>
+      <div class="flow">Buyout initiated → Valuation &amp; terms agreed → Consideration settled → Ownership consolidated</div>
+      <p class="small"><strong>Illustrative buyout premium: 14.5% to 15%.</strong> Subject to property-specific terms and pricing basis. Not a guaranteed return, and no buyout or premium is guaranteed.</p>
+    </div></div>
+    <div class="panel" data-group="earn" data-idx="3"><div class="glass tilt detail">
+      <span class="num">EXIT 03 · PROGRAMMATIC LIQUIDITY WINDOW</span><h3>A planned exit after 12 months</h3>
+      <p>Where a peer-to-peer sale or full buyout hasn't happened, the proposed window lets you request an exit once the applicable minimum 12-month holding period is met. Each request is evaluated under the platform process.</p>
+      <div class="flow">12-month holding → Exit request → Evaluation &amp; consideration → Settlement &amp; records updated</div>
+      <p class="small"><strong>Proposed: up to 12% exit consideration.</strong> Subject to definitive transaction documents, valuation basis, exit acceptance, availability of funds and applicable law. Not guaranteed.</p>
+    </div></div>
+    <div class="panel" data-group="earn" data-idx="4"><div class="glass tilt detail">
+      <span class="num">EXIT 04 · COMMERCIAL PROPERTY SALE</span><h3>Decided together</h3>
+      <p>When a commercial property is sold, the proposal goes to investors under the LLP / SPV governance framework. Net proceeds are calculated after expenses, taxes and statutory deductions, then shared according to documented economic rights.</p>
+      <div class="flow">Proposal circulated → Investor consent → Approval determined → Net proceeds distributed</div>
+      <p class="small"><strong>Proposed approval threshold: more than 60%.</strong> The threshold and voting basis will be set in the definitive LLP / SPV agreements. No sale price or return is guaranteed.</p>
+    </div></div>
+    <p class="fine reveal">Rental income, distributions, valuations, exit timelines and transfer opportunities depend on occupancy, market conditions, counterparties and definitive transaction terms. No rental return, yield, liquidity or capital exit is guaranteed.</p>
+  </div>
+</section>
+
+<!-- 17 PORTAL (dark) -->
+<section class="slide theme-dark" id="portal">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow reveal">15 · Your portal</span>
+      <h2 class="wr">Your whole portfolio, on one screen.</h2>
+      <p class="lede reveal">Properties, allocations, distributions, documents, exit options and profile. Connected, and always to hand.</p>
+      <div class="chips reveal"><span class="chip">Portfolio</span><span class="chip">Financials</span><span class="chip">Documents</span><span class="chip">Marketplace &amp; exit</span><span class="chip">Profile &amp; compliance</span></div>
+    </div>
+    <div class="glass portal tilt reveal">
+      <div class="portal-top"><strong>ESHWARA · Investor portal</strong><span class="live">Sample layout</span></div>
+      <div class="portal-body">
+        <div class="kpi"><small>Allocated sq. ft.</small><b>25</b></div>
+        <div class="kpi"><small>Capital basis</small><b>₹50,000</b></div>
+        <div class="kpi wide"><small>Distribution history (placeholder)</small><div class="bars" id="bars"></div></div>
+      </div>
+      <p class="sample-note">Illustrative preview. Figures are placeholders, not portfolio data, and are not indicative of any investment outcome.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 18 TRANSPARENCY (light) -->
+<section class="slide theme-light" id="transparency">
+  <div class="wrap">
+    <span class="eyebrow reveal">16 · Transparency</span>
+    <h2 class="wr">Open by design. Every property. Every document.</h2>
+    <p class="lede reveal">Property, legal, financial, ownership and transaction information, arranged so you can find what you need.</p>
+    <div class="layers mt">
+      <div class="glass tilt layer reveal"><span class="num">01 · PROPERTY</span><h3>The property</h3><p>Location, area, photos, layouts, capital basis and valuation reports.</p></div>
+      <div class="glass tilt layer reveal"><span class="num">02 · LEGAL</span><h3>Legal &amp; diligence</h3><p>Title and search records, legal reports where available, and approvals.</p></div>
+      <div class="glass tilt layer reveal"><span class="num">03 · MONEY</span><h3>Financials</h3><p>Acquisition price, stamp duty and fees, funding progress and payment history.</p></div>
+      <div class="glass tilt layer reveal"><span class="num">04 · LIQUIDITY</span><h3>Marketplace &amp; exit</h3><p>Peer-to-peer listings, buyout opportunities and the 12-month window.</p></div>
+      <div class="glass tilt layer reveal"><span class="num">05 · EXIT</span><h3>Exit routes</h3><p>Available transfer routes, eligibility and contractual exit terms.</p></div>
+    </div>
+    <div class="statutory reveal"><strong>Company records:</strong><span>Incorporation certificate</span><span>PAN</span><span>TAN</span><span>ESIC registration</span><span>Director DIN records</span></div>
+    <p class="fine reveal">Company-level statutory documents relate to the operating entity and are separate from property-specific title records, due-diligence materials and investor ownership documents.</p>
+  </div>
+</section>
+
+<!-- 19 RISKS (dark) -->
+<section class="slide theme-dark" id="risks">
+  <div class="wrap">
+    <span class="eyebrow reveal">17 · Before you commit</span>
+    <h2 class="wr">What to know before you invest.</h2>
+    <p class="lede reveal">Fractional commercial real estate carries property, market, income, liquidity, tax and structural risks. Read the transaction documents and take independent legal, tax and financial advice before investing.</p>
+    <div class="risk-grid">
+      <div class="glass tilt risk reveal"><h3>Market &amp; value</h3><p>Commercial values move with economic cycles, interest rates, infrastructure and local demand. Capital can depreciate.</p></div>
+      <div class="glass tilt risk reveal"><h3>Rent &amp; yield</h3><p>Income may vary with lease renewals, vacancy, collection delays and operating costs. Distributions are not assured.</p></div>
+      <div class="glass tilt risk reveal"><h3>Liquidity</h3><p>Fractional interests are not traded on public exchanges and may be hard to sell. A transfer depends on buyer demand and agreed pricing.</p></div>
+      <div class="glass tilt risk reveal"><h3>Exit &amp; settlement</h3><p>Buyouts and exit mechanisms depend on contract terms, buyer participation and funding. Neither is guaranteed.</p></div>
+      <div class="glass tilt risk reveal"><h3>Legal &amp; structure</h3><p>Your rights depend on the SPV / LLP, the governing agreements and the property documents. Disputes can affect access to capital.</p></div>
+      <div class="glass tilt risk reveal"><h3>Costs &amp; tax</h3><p>Stamp duty, registration, property tax, compliance and transaction fees can reduce net income and exit proceeds.</p></div>
+      <div class="glass tilt risk reveal"><h3>Tenancy</h3><p>Tenant default, early lease termination and repairs can disrupt operations and reduce distributable income.</p></div>
+      <div class="glass tilt risk reveal"><h3>Projections</h3><p>Indicative valuations, target yields and past performance do not guarantee future results. You may lose part or all of your capital.</p></div>
+    </div>
+    <p class="disclaimer reveal">This presentation is for information only and should be read with the definitive transaction documents and applicable risk disclosures. It is not a substitute for independent legal, tax or financial advice. Fractional interests may be illiquid and hard to transfer. Projected returns, rental distributions, capital appreciation, buyer availability and exit timelines are not guaranteed. Investment outcomes depend on property performance, contract terms and applicable law. Confidential and proprietary: prepared exclusively for discussion by Eshwara Proptech Private Limited. This presentation does not constitute an offer of securities, a public deposit solicitation, a collective investment scheme (CIS), or financial advice under applicable law.</p>
+  </div>
+</section>
+
+<!-- 20 FAQ + CONTACT (light) -->
+<section class="slide theme-light" id="contact">
+  <div class="wrap">
+    <span class="eyebrow reveal">Thank you</span>
+    <h2 class="wr">Let's talk about your first fraction.</h2>
+    <p class="lede reveal">Structured due diligence, documented ownership and open information, from the first conversation onward.</p>
+    <div class="grid g3 mt">
+      <div class="glass tilt reveal"><span class="num">CORPORATE OFFICE</span><h3>Visit us</h3><p>03, Kanak Complex, Moti Bunglow, A.B. Road,<br>Dewas, Madhya Pradesh</p><p class="small">Physical diligence by appointment</p></div>
+      <div class="glass tilt reveal"><span class="num">REGISTERED OFFICE · MCA</span><h3>Registered office</h3><p>242, Green Valley, Dewas,<br>Madhya Pradesh 455001, India</p><p class="small">Jurisdiction: ROC Gwalior</p></div>
+      <div class="glass tilt reveal"><span class="num">ONLINE &amp; WHATSAPP</span><h3>Write to us</h3><p>Website: <a href="https://www.eshwara.in">www.eshwara.in</a><br>Email: <a href="mailto:invest@eshwara.in">invest@eshwara.in</a></p><p>WhatsApp: <a href="https://wa.me/919806302718">+91 98063 02718</a><br><a href="https://wa.me/918602736596">+91 86027 36596</a></p></div>
+    </div>
+
+    <div class="faq reveal">
+      <h3>Common questions</h3>
+      <details>
+        <summary>What does Eshwara do?</summary>
+        <p>Eshwara Proptech Private Limited is a PropTech platform for fractional ownership of premium commercial and plotted property in Central India. Each asset is verified and documented before it is offered.</p>
+      </details>
+      <details>
+        <summary>What is the minimum investment?</summary>
+        <p>Fractions start from a rate of ₹2,000 per sq. ft., illustrative and subject to each listing. Every listing states its own rate and minimum ticket size before you commit.</p>
+      </details>
+      <details>
+        <summary>Do I get legal ownership?</summary>
+        <p>Ownership is held through the applicable SPV / LLP structure for each property, and your interest is documented in the executed LLP deed. An LLP deed or platform record does not, on its own, establish registered title to the underlying property. Your participation units measure your partnership interest in the SPV. They are not a security or a negotiable instrument.</p>
+      </details>
+      <details>
+        <summary>How do I exit?</summary>
+        <p>The routes described on this site are peer-to-peer transfer, full-asset buyout, a proposed 12-month exit window and a collective decision on commercial sale. None of these is guaranteed, and each follows the transaction terms for that property.</p>
+      </details>
+      <details>
+        <summary>Are returns guaranteed?</summary>
+        <p>No. Rental income, distributions, valuations, buyer availability and exit outcomes are not guaranteed. You may lose part or all of your capital. Read the risk disclosure and take independent advice first.</p>
+      </details>
+      <details>
+        <summary>Is this an offer of securities?</summary>
+        <p>No. This website does not constitute an offer of securities, a public deposit solicitation, a collective investment scheme (CIS), or financial advice under applicable law.</p>
+      </details>
+      <details>
+        <summary>Where is my money held?</summary>
+        <p>Payments are collected through the Payment Gateway and paid into a Designated Account in the SPV's name. No participant has individual control of that account, and payments are not used for Eshwara's own purposes. No independent escrow service is provided at present.</p>
+      </details>
+      <details>
+        <summary>What fees apply?</summary>
+        <p>Platform fees, plus 18% GST: 1.5% on a primary purchase, 2.5% on a sale made outside the P2P Desk, and 1.25% each for the buyer and the seller on a P2P Desk transfer. SPV-level costs such as property management, statutory dues and audit are paid from SPV funds.</p>
+      </details>
+      <details>
+        <summary>Can I cancel after paying?</summary>
+        <p>Within 48 hours of booking, the full booking amount is refunded. From 48 hours to 7 days, the booking amount is refunded less a 2% deduction. After 7 days and before title allocation, it is refunded less a 5% deduction. After title allocation there is no cancellation, and exit is available only under the agreement. The booking amount is 10% of the title value unless the transaction schedule says otherwise.</p>
+      </details>
+      <details>
+        <summary>Can processing be paused?</summary>
+        <p>Yes, during a Gate Event, such as a regulatory direction, a material legal or compliance concern, insolvency or enforcement proceedings, or a banking or payment gateway disruption. Purchase actions may be deferred. Accrued rights are not lost, and processing resumes when the event ends.</p>
+      </details>
+      <details>
+        <summary>Which law applies, and how are disputes resolved?</summary>
+        <p>Indian law governs. Disputes go first to good-faith discussion. If they are not resolved within 30 days of written notice, they go to arbitration under the Arbitration and Conciliation Act, 1996, seated in Dewas, Madhya Pradesh, in English.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-top">
+    <div><b>ESHWARA PROPTECH PRIVATE LIMITED</b><br>CIN: U62011MP2026PTC086668 · <a href="https://www.eshwara.in">www.eshwara.in</a></div>
+    <div>Structured due diligence · Documented ownership · Open information</div>
+  </div>
+  <p>Confidential &amp; proprietary. Prepared for discussion only. This website does not constitute an offer of securities, a public deposit solicitation, a collective investment scheme (CIS), or financial advice under applicable law. Rental income, returns, liquidity and exit outcomes are not guaranteed. Information here is illustrative and subject to definitive transaction documents.</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/919806302718" aria-label="Chat with Eshwara on WhatsApp">WhatsApp</a>
+
+<!-- Sticky CTA: mobile only (template pattern) -->
+<div class="sticky-cta" role="region" aria-label="Quick actions">
+  <a href="#how" class="btn ghost">How it works</a>
+  <a href="#contact" class="btn primary">Get in touch</a>
+</div>
+
+<script type="module" src="js/app.js"></script>
+<script type="module" src="js/motion.js"></script>
+<script type="module" src="js/audio.js"></script>
+</body>
+</html>
